@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>AksaRaa Studio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#eef1fb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+<!--@css 01-base.css-->
+<!--@css 02-glass-ui.css id=glass-ui-->
+<style id="print-page-rule">@page{size:148mm 210mm;margin:0}</style>
+<!--@css 04-v4-fixes.css id=v4-fixes-->
+<!--@css 05-v5.css id=v5-->
+
+</head>
+<body data-mode="tulis">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d7cff"/><stop offset="1" stop-color="#b86bff"/></linearGradient><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></symbol><symbol id="i-cloudup" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 1 1 .9-8.9A6 6 0 0 1 19.5 11 3.5 3.5 0 0 1 18 18"/><path d="M12 12v8m0-8-3 3m3-3 3 3"/></symbol><symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.4 2.8 5.3 3.1 5.3 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></symbol><symbol id="i-noindent" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16M8 9l-3 3 3 3"/></symbol><symbol id="i-scene" viewBox="0 0 24 24"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3.2"/></symbol></defs><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol><symbol id="i-save" viewBox="0 0 24 24"><path d="M5 3h11l3 3v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM7 3v5h8V3M7 21v-7h10v7"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M13 5v4M7 15v4"/></symbol><symbol id="i-pdf" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M12 11v6M9.5 14.5 12 17l2.5-2.5"/></symbol><symbol id="i-bold" viewBox="0 0 24 24"><path d="M7 5h6a3.5 3.5 0 0 1 0 7H7zM7 12h7a3.5 3.5 0 0 1 0 7H7z"/></symbol><symbol id="i-italic" viewBox="0 0 24 24"><path d="M10 5h8M6 19h8M14 5l-4 14"/></symbol><symbol id="i-h1" viewBox="0 0 24 24"><path d="M5 5v14M13 5v14M5 12h8M17 10l2-1v10"/></symbol><symbol id="i-h2" viewBox="0 0 24 24"><path d="M5 5v14M13 5v14M5 12h8M16 10.5a2 2 0 1 1 3.6 1.2L16 19h4.5"/></symbol><symbol id="i-quote" viewBox="0 0 24 24"><path d="M7 7h4v4c0 3-1.5 5-4 6M15 7h4v4c0 3-1.5 5-4 6"/></symbol><symbol id="i-indent1" viewBox="0 0 24 24"><path d="M4 5h16M4 19h16M10 10h10M10 14h10M4 9l3 3-3 3"/></symbol><symbol id="i-indentfull" viewBox="0 0 24 24"><path d="M4 5h16M4 19h16M8 9h12M8 13h12M4 9v6"/></symbol><symbol id="i-blank" viewBox="0 0 24 24"><path d="M12 3v5M9.5 5.5 12 3l2.5 2.5M12 21v-5M9.5 18.5 12 21l2.5-2.5M5 12h14"/></symbol><symbol id="i-pagebreak" viewBox="0 0 24 24"><path d="M5 3v5h14V3M5 21v-5h14v5M3 12h3M10 12h4M18 12h3"/></symbol><symbol id="i-dropcap" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM14 6h6M14 10h6M4 15h16M4 19h16"/></symbol><symbol id="i-alignc" viewBox="0 0 24 24"><path d="M4 6h16M7 10h10M4 14h16M7 18h10"/></symbol><symbol id="i-alignr" viewBox="0 0 24 24"><path d="M4 6h16M10 10h10M4 14h16M10 18h10"/></symbol><symbol id="i-footnote" viewBox="0 0 24 24"><path d="M4 20 10 5l6 15M6.5 15h7M19 4v5M17.5 5.5 19 4"/></symbol><symbol id="i-image" viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM8.5 10h.01M21 16l-5-5-8 8"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-4.5-4.5"/></symbol><symbol id="i-toc" viewBox="0 0 24 24"><path d="M4 6h2M9 6h11M4 12h2M9 12h11M4 18h2M9 18h11"/></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19zM14 7l3 3"/></symbol><symbol id="i-pages" viewBox="0 0 24 24"><path d="M7 3h8l4 4v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM15 3v4h4M9 12h6M9 16h6"/></symbol><symbol id="i-help" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol><symbol id="i-rocket" viewBox="0 0 24 24"><path d="M5 19c0-3 1-4 3-4M14 4c3 0 6 3 6 6-2 4-5 6-9 7l-4-4c1-4 3-7 7-9zM15 9h.01"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol><symbol id="i-crop" viewBox="0 0 24 24"><path d="M6 3v15h15M3 6h15v15"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5"/></symbol><symbol id="i-key" viewBox="0 0 24 24"><path d="M14 10a4 4 0 1 0-3.5 4L14 17.5V20h2.5v-2h2v-2.5L13 10M9 9h.01"/></symbol><symbol id="i-focus" viewBox="0 0 24 24"><path d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4"/></symbol><symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5M12 7v5l3 3"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol><symbol id="i-cmd" viewBox="0 0 24 24"><path d="M9 9V6a3 3 0 1 0-3 3h3zM9 15v3a3 3 0 1 1-3-3h3zM15 9h3a3 3 0 1 0-3-3v3zM15 15v3a3 3 0 1 0 3-3h-3z"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6M10 11v6M14 11v6"/></symbol><symbol id="i-edit" viewBox="0 0 24 24"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M19 12l-7 7-7-7"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol><symbol id="i-lib" viewBox="0 0 24 24"><path d="M4 4v16M9 4v16M14 5l4 14M19 4l3 16"/></symbol></svg><div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header>
+  <button id="btn-menu" title="Menu &amp; Daftar Bab"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
+  <div class="brand"><svg class="logo" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="url(#lg)"/><path d="M9 23 16 8l7 15M11.8 18h8.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="8" r="2" fill="#fff" opacity=".8"/></svg><span class="bname">AksaRaa</span><small id="doc-name">buku.raa</small></div>
+  <span class="dirty-dot" title="Ada perubahan belum disimpan">●</span>
+  <div class="spacer"></div>
+  <div class="mode-toggle" style="--i:0">
+    <button data-mode="tulis" class="active"><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg><span class="lbl">Tulis</span></button>
+    <button data-mode="layout"><svg class="ic" aria-hidden="true"><use href="#i-pages"/></svg><span class="lbl">Tata Letak</span></button>
+    <button data-mode="bantuan"><svg class="ic" aria-hidden="true"><use href="#i-help"/></svg><span class="lbl">Bantuan</span></button>
+  </div>
+  <div class="spacer"></div>
+  <button id="btn-catalog" title="Katalog proyek (Ctrl+Shift+O)"><svg class="ic" aria-hidden="true"><use href="#i-grid"/></svg><span class="label">Katalog</span></button>
+  <button id="btn-new" class="" title="Dokumen Baru (Ctrl+N)"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg><span class="label">Baru</span></button>
+  <button id="btn-open" class="" title="Buka .raa / .md / .docx (Ctrl+O)"><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg><span class="label">Buka</span></button>
+  <button id="btn-save" class="" title="Simpan ke GitHub (Ctrl+S)"><svg class="ic" aria-hidden="true"><use href="#i-cloudup"/></svg><span class="label">Simpan</span></button>
+  <button id="btn-download" class="" title="Unduh ke perangkat: .raa, .md, .txt, .html, .epub, PDF (Ctrl+Shift+S = .raa)"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg><span class="label">Unduh</span></button>
+  <button id="btn-sync" class="sync-chip" data-st="none" title="Sinkron GitHub"><span class="dot"></span><span class="label" id="sync-label">GitHub</span></button>
+  <button id="btn-setup" class="" title="Pengaturan Buku &amp; Margin"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg><span class="label">Setelan</span></button>
+  <button id="btn-focus" title="Mode Fokus (Ctrl+Shift+F)"><svg class="ic" aria-hidden="true"><use href="#i-focus"/></svg><span class="label">Fokus</span></button>
+  <button id="btn-palette" title="Perintah cepat (Ctrl+K)"><svg class="ic" aria-hidden="true"><use href="#i-cmd"/></svg></button>
+  <button id="btn-theme" title="Ganti tema terang/gelap"><svg class="ic" aria-hidden="true"><use id="theme-use" href="#i-moon"/></svg></button>
+  <button id="btn-pdf" class="primary" title="Unduh PDF presisi (lewat dialog cetak)"><svg class="ic" aria-hidden="true"><use href="#i-pdf"/></svg><span class="label">Export PDF</span></button>
+</header>
+
+<div id="proto-banner" hidden>
+  <span>Kamu membuka AksaRaa lewat <code>file://</code>. Agar penyimpanan browser (IndexedDB) dan GitHub berjalan konsisten, jalankan lewat server lokal: <code>python -m http.server 8080</code> lalu buka <code>http://localhost:8080</code>.</span>
+  <span class="spacer"></span><button id="proto-copy">Salin perintah</button><button id="proto-close">Tutup</button>
+</div>
+
+<div id="draft-banner" hidden>
+  <span id="draft-msg">Draf sebelumnya dipulihkan otomatis.</span>
+  <span class="spacer"></span>
+  <button id="draft-clear">Mulai baru</button>
+</div>
+
+<div id="layout">
+  <aside id="drawer" aria-label="Menu dan struktur bab">
+    <div class="drawer-handle" aria-hidden="true"></div>
+    <div class="drawer-header">
+      <span class="dh"><svg class="logo" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="url(#lg)"/><path d="M9 23 16 8l7 15M11.8 18h8.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="8" r="2" fill="#fff" opacity=".8"/></svg><span>AksaRaa<small>Studio</small></span></span>
+      <button id="drawer-close" title="Tutup menu" aria-label="Tutup menu"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="drawer-scroll">
+      <div class="stats-card" id="stats-card">
+        <div class="sc-top"><span class="sc-label">Progres naskah</span><span class="sc-pct" id="sc-pct">0%</span></div>
+        <div class="sc-bar"><i id="sc-bar"></i></div>
+        <div class="sc-grid">
+          <div><b id="sc-words">0</b><span>kata</span></div>
+          <div><b id="sc-chapters">0</b><span>bab</span></div>
+          <div><b id="sc-pages">0</b><span>hal.</span></div>
+          <div><b id="sc-read">0</b><span>mnt baca</span></div>
+        </div>
+        <div class="sc-target" id="sc-target">Target: 50.000 kata</div>
+        <div class="sc-target" id="sc-today"></div>
+      </div>
+      <div class="drawer-section-title">File</div>
+      <div class="drawer-menu">
+        <button id="drawer-new"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg>Dokumen baru</button>
+        <button id="drawer-catalog"><svg class="ic" aria-hidden="true"><use href="#i-grid"/></svg>Katalog proyek <span class="kbd">Ctrl ⇧ O</span></button>
+        <button id="drawer-open"><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>Buka .raa / .md / .docx</button>
+        <button id="drawer-save"><svg class="ic" aria-hidden="true"><use href="#i-cloudup"/></svg>Simpan ke GitHub <span class="kbd">Ctrl S</span></button>
+        <button id="drawer-dl-raa"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Unduh .raa ke perangkat</button>
+        <button id="drawer-setup"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg>Pengaturan buku &amp; margin</button>
+      </div>
+      <div class="drawer-section-title">GitHub &amp; Sinkron</div>
+      <div class="drawer-menu">
+        <button id="drawer-gh"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>Koneksi GitHub</button>
+        <button id="drawer-sync"><svg class="ic" aria-hidden="true"><use href="#i-cloudup"/></svg>Sinkron sekarang</button>
+      </div>
+      <div class="drawer-section-title">Unduh &amp; Terbit</div>
+      <div class="drawer-menu">
+        <button id="drawer-pdf"><svg class="ic" aria-hidden="true"><use href="#i-pdf"/></svg>Unduh PDF cetak</button>
+        <button id="drawer-epub"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg>Unduh EPUB ebook</button>
+        <button id="drawer-md"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg>Unduh Markdown (.md)</button>
+        <button id="drawer-txt"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg>Unduh Teks polos (.txt)</button>
+        <button id="drawer-html"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Unduh HTML web</button>
+        <button id="drawer-preflight"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Siap Terbit? (cek)</button>
+      </div>
+      <div class="drawer-section-title">Alat Penulis</div>
+      <div class="drawer-menu">
+        <button id="drawer-focus"><svg class="ic" aria-hidden="true"><use href="#i-focus"/></svg>Mode Fokus</button>
+        <button id="drawer-hf"><svg class="ic" aria-hidden="true"><use href="#i-pages"/></svg>Halaman, header &amp; nomor</button>
+        <button id="drawer-history"><svg class="ic" aria-hidden="true"><use href="#i-history"/></svg>Riwayat versi</button>
+        <button id="drawer-titlepage"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg>Sisipkan halaman judul</button>
+        <button id="drawer-palette"><svg class="ic" aria-hidden="true"><use href="#i-cmd"/></svg>Perintah cepat <span class="kbd">Ctrl K</span></button>
+      </div>
+      <div class="drawer-section-title outline-head"><span>Struktur Bab &amp; Judul</span><button id="btn-add-chapter" title="Tambah bab baru di akhir"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg>Bab</button></div>
+      <div class="outline" id="outline"></div>
+      <div class="drawer-foot">AksaRaa v5 · draf tersimpan otomatis di IndexedDB · <b>Simpan</b> = GitHub, <b>Unduh</b> = perangkat.</div>
+    </div>
+  </aside>
+
+<main>
+
+  <section id="mode-tulis">
+    <div id="toolbar">
+      <button data-fmt="bold" title="Tebal (**teks**)"><svg class="ic" aria-hidden="true"><use href="#i-bold"/></svg></button>
+      <button data-fmt="italic" title="Miring (*teks*)"><svg class="ic" aria-hidden="true"><use href="#i-italic"/></svg></button>
+      <div class="sep"></div>
+      <button data-fmt="h1" title="Judul Bab (# )"><svg class="ic" aria-hidden="true"><use href="#i-h1"/></svg></button>
+      <button data-fmt="h2" title="Sub-bab (## )"><svg class="ic" aria-hidden="true"><use href="#i-h2"/></svg></button>
+      <button data-fmt="quote" title="Kutipan (&gt; )"><svg class="ic" aria-hidden="true"><use href="#i-quote"/></svg></button>
+      <div class="sep"></div>
+      <button data-fmt="indent1" title="Indent awal paragraf (=&gt; )"><svg class="ic" aria-hidden="true"><use href="#i-indent1"/></svg></button>
+      <button data-fmt="indentfull" title="Indent penuh 1 paragraf (=f&gt; )"><svg class="ic" aria-hidden="true"><use href="#i-indentfull"/></svg></button>
+      <button data-fmt="noindent" title="Paksa tanpa indent (=0&gt; )"><svg class="ic" aria-hidden="true"><use href="#i-noindent"/></svg></button>
+      <button data-fmt="blank" title="Spasi kosong (=br=)"><svg class="ic" aria-hidden="true"><use href="#i-blank"/></svg></button>
+      <button data-fmt="scene" title="Pemisah adegan (* * *)"><svg class="ic" aria-hidden="true"><use href="#i-scene"/></svg></button>
+      <button data-fmt="pagebreak" title="Pisah halaman (=====)"><svg class="ic" aria-hidden="true"><use href="#i-pagebreak"/></svg></button>
+      <div class="sep"></div>
+      <button data-fmt="dropcap" title="Huruf besar awal / Dropcap"><svg class="ic" aria-hidden="true"><use href="#i-dropcap"/></svg></button>
+      <button data-fmt="align-center" title="Rata tengah"><svg class="ic" aria-hidden="true"><use href="#i-alignc"/></svg></button>
+      <button data-fmt="align-right" title="Rata kanan"><svg class="ic" aria-hidden="true"><use href="#i-alignr"/></svg></button>
+      <div class="sep"></div>
+      <button data-fmt="footnote" title="Catatan kaki ([^...])"><svg class="ic" aria-hidden="true"><use href="#i-footnote"/></svg></button>
+      <button data-fmt="img" title="Sisipkan gambar"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg></button>
+      <button data-fmt="toc" title="Daftar isi otomatis (opsional)"><svg class="ic" aria-hidden="true"><use href="#i-toc"/></svg></button>
+      <div class="sep"></div>
+      <button data-fmt="find" title="Cari &amp; Ganti"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg></button>
+      <div class="sep"></div>
+      <button data-fmt="focus" title="Mode Fokus (Ctrl+Shift+F)"><svg class="ic" aria-hidden="true"><use href="#i-focus"/></svg></button>
+      <button data-fmt="palette" title="Perintah cepat (Ctrl+K)"><svg class="ic" aria-hidden="true"><use href="#i-cmd"/></svg></button>
+    </div>
+
+    <div id="findbar" hidden>
+      <input type="text" id="find-q" placeholder="Cari teks…">
+      <input type="text" id="replace-q" placeholder="Ganti dengan…">
+      <button id="btn-find-next">Cari</button>
+      <button id="btn-replace-one">Ganti</button>
+      <button id="btn-replace-all">Ganti Semua</button>
+      <span id="find-info"></span>
+      <button id="btn-find-close" title="Tutup"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+
+    <div id="editor-wrap">
+      <textarea id="editor" spellcheck="false" wrap="soft" placeholder="Mulai menulis naskah buku Anda…"></textarea>
+    </div>
+  </section>
+
+  <section id="mode-layout" hidden>
+    <div class="layout-controls">
+      <span id="page-count">— halaman</span>
+      <label>Ukuran
+        <select id="page-size">
+          <option value="A5">A5 (148×210 mm)</option>
+          <option value="B5">B5 (176×250 mm)</option>
+          <option value="13x19">Novel 13×19 cm</option>
+          <option value="14x21">Novel 14×21 cm</option>
+          <option value="A4">A4 (210×297 mm)</option>
+        </select>
+      </label>
+      <button id="layout-setup"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg>Margin &amp; Font</button><button id="layout-toc"><svg class="ic" aria-hidden="true"><use href="#i-toc"/></svg>Daftar Isi</button>
+      <button id="layout-hf"><svg class="ic" aria-hidden="true"><use href="#i-pages"/></svg>Header &amp; Nomor</button>
+      <button id="layout-pdf" class="accent"><svg class="ic" aria-hidden="true"><use href="#i-pdf"/></svg>Export PDF</button>
+      <div class="layout-hint">Klik gambar di halaman untuk menarik sudut/sisi (resize) atau seret (drag) untuk memindahkan posisi.</div>
+    </div>
+    <div class="pages" id="pages"></div>
+  </section>
+
+  <section id="mode-bantuan" hidden>
+    <nav class="help-nav" aria-label="Topik bantuan">
+      <h4>Pusat Bantuan</h4>
+      <button class="active" data-h="h-mulai"><svg class="ic" aria-hidden="true"><use href="#i-rocket"/></svg>Mulai Cepat</button>
+      <button data-h="h-sintaks"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Sintaks &amp; Simbol</button>
+      <button data-h="h-toc"><svg class="ic" aria-hidden="true"><use href="#i-toc"/></svg>Daftar Isi</button>
+      <button data-h="h-media"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg>Gambar &amp; Catatan Kaki</button>
+      <button data-h="h-layout"><svg class="ic" aria-hidden="true"><use href="#i-pages"/></svg>Tata Letak &amp; PDF</button>
+      <button data-h="h-file"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg>File &amp; Impor</button>
+      <button data-h="h-faq"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg>Pintasan &amp; FAQ</button>
+      <button data-h="h-terbit"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg>Ekspor &amp; Terbit</button>
+      <button data-h="h-github"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub &amp; Sinkron</button>
+      <button data-h="h-alat"><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg>Alat Penulis</button>
+    </nav>
+    <div class="help-body" id="help-body">
+
+      <article class="help-panel" id="h-mulai">
+        <h2>Mulai Cepat</h2>
+        <p class="lead">AksaRaa mengubah naskah teks biasa menjadi halaman buku siap cetak: ukuran kertas, margin, nomor halaman, catatan kaki, dan PDF presisi.</p>
+        <ol class="steps">
+          <li><b>Tulis</b> naskah di tab <b>Tulis</b>. Gunakan simbol sederhana seperti <code>#</code> untuk judul bab atau tombol di pita atas.</li>
+          <li><b>Atur buku</b> lewat tombol <b>Setelan</b>: judul, penulis, ukuran kertas, font, margin, dan (opsional) Daftar Isi.</li>
+          <li><b>Periksa</b> hasilnya di tab <b>Tata Letak</b>. Di sana kamu bisa menggeser dan mengubah ukuran gambar langsung di halaman.</li>
+          <li><b>Export PDF</b>, lalu pilih <i>Simpan sebagai PDF</i> pada dialog cetak browser.</li>
+          <li><b>Simpan</b> ke GitHub atau <b>Unduh</b> file <code>.raa</code> agar pekerjaan bisa dilanjutkan kapan saja.</li>
+        </ol>
+        <div class="tip"><b>Aman dari lupa menyimpan.</b> Draf otomatis tersimpan di browser dan dipulihkan saat kamu membuka AksaRaa lagi. Titik oranye di header berarti ada perubahan yang belum disimpan ke file.</div>
+        <button class="help-cta" data-act="layout"><svg class="ic" aria-hidden="true"><use href="#i-pages"/></svg>Lihat Tata Letak</button>
+        <button class="help-cta" data-act="toc"><svg class="ic" aria-hidden="true"><use href="#i-toc"/></svg>Atur Daftar Isi</button>
+      </article>
+
+      <article class="help-panel" id="h-sintaks" hidden>
+        <h2>Sintaks &amp; Simbol</h2>
+        <p class="lead">Semua simbol ditulis di awal baris. Tombol pita atas akan menyisipkannya otomatis, dan menekan tombol yang sama lagi akan melepasnya.</p>
+        <table>
+          <tr><th>Tulis</th><th>Hasil</th></tr>
+          <tr><td><code># Judul</code></td><td>Judul Bab. <b>Selalu memulai halaman baru.</b> Tercantum di Daftar Isi.</td></tr>
+          <tr><td><code>## Judul</code></td><td>Sub-bab. Tercantum di Daftar Isi jika tingkat "Bab + Sub-bab" dipilih.</td></tr>
+          <tr><td><code>### </code> / <code>#### </code></td><td>Judul tingkat 3 dan 4 (tidak masuk Daftar Isi).</td></tr>
+          <tr><td><code>**tebal**</code> &nbsp; <code>*miring*</code></td><td>Huruf tebal dan miring.</td></tr>
+          <tr><td><code>&gt; kutipan</code></td><td>Kutipan dengan garis tepi.</td></tr>
+          <tr><td><code>=f&gt; teks</code></td><td><b>Indent penuh</b> satu paragraf tanpa garis tepi. Cocok untuk surat, puisi, atau kutipan panjang. <i>Menggantikan simbol lama <code>&gt;&gt;</code> yang bentrok dengan kutipan.</i></td></tr>
+          <tr><td><code>=&gt; teks</code></td><td>Paksa baris pertama paragraf menjorok (misalnya tepat setelah judul).</td></tr>
+          <tr><td><code>=0&gt; teks</code></td><td><b>Paksa tanpa indent</b> pada satu paragraf, meski sistem biasanya menjorokkannya. Bisa digabung: <code>=0&gt; [dropcap] ...</code></td></tr>
+          <tr><td><code>* * *</code></td><td>Pemisah adegan (simbol bisa diganti di <b>Halaman &amp; Tipografi</b>).</td></tr>
+          <tr><td><code>=br=</code> atau <code>=br=3</code></td><td>Spasi kosong vertikal. Angka menentukan jumlah baris (maksimal 8).</td></tr>
+          <tr><td><code>=====</code></td><td>Pisah halaman paksa (5 tanda sama dengan atau lebih).</td></tr>
+          <tr><td><code>---</code></td><td>Garis pemisah horizontal.</td></tr>
+          <tr><td><code>[dropcap] teks</code></td><td>Huruf pertama paragraf dibuat besar (dropcap).</td></tr>
+          <tr><td><code>[align:center] teks</code></td><td>Rata <code>left</code>, <code>center</code>, <code>right</code>, atau <code>justify</code> untuk satu paragraf.</td></tr>
+          <tr><td><code>[^isi catatan]</code></td><td>Catatan kaki otomatis bernomor di dasar halaman.</td></tr>
+          <tr><td><code>`kode`</code></td><td>Teks monospasi inline.</td></tr>
+        </table>
+        <h3>Menggabungkan penanda</h3>
+        <p>Penanda di awal paragraf boleh digabung dan urutannya bebas:</p>
+        <pre>=f&gt; [align:center] [dropcap] Aku masih ingat malam itu...</pre>
+        <h3>Aturan paragraf</h3>
+        <ul>
+          <li>Baris yang berurutan tanpa baris kosong digabung menjadi <b>satu paragraf</b>.</li>
+          <li>Paragraf pertama setelah judul tidak menjorok, paragraf berikutnya menjorok otomatis (standar tipografi buku).</li>
+          <li>Teks <code>=f&gt;</code> dan <code>=&gt;</code> di tengah paragraf diperlakukan sebagai teks biasa. Hanya yang berada di <b>awal baris</b> yang dianggap penanda.</li>
+        </ul>
+        <div class="tip"><b>Migrasi dari versi lama.</b> Saat membuka file <code>.raa</code> lama, baris yang diawali <code>&gt;&gt; </code> otomatis diubah menjadi <code>=f&gt; </code>. Untuk file <code>.md</code> atau <code>.docx</code> hasil impor, gunakan Cari &amp; Ganti jika perlu.</div>
+      </article>
+
+      <article class="help-panel" id="h-toc" hidden>
+        <h2>Daftar Isi Otomatis</h2>
+        <p class="lead">Fitur opsional. Secara bawaan <b>nonaktif</b>, jadi bukumu tidak berubah kecuali kamu menyalakannya.</p>
+        <h3>Cara mengaktifkan</h3>
+        <ol class="steps">
+          <li>Klik ikon daftar isi di pita atas, tombol <b>Daftar Isi</b> di tab Tata Letak, atau buka <b>Setelan</b> lalu cari kotak bergaris putus-putus.</li>
+          <li>Centang <b>Buat halaman Daftar Isi otomatis</b>.</li>
+          <li>Isi <b>Jadi halaman urutan ke-</b>. Contoh: <code>1</code> berarti Daftar Isi menjadi halaman pertama, <code>3</code> berarti menjadi halaman ketiga.</li>
+          <li>Pilih tingkat judul, ubah judul halaman jika perlu, lalu klik <b>Terapkan</b>.</li>
+        </ol>
+        <button class="help-cta" data-act="toc"><svg class="ic" aria-hidden="true"><use href="#i-toc"/></svg>Buka Pengaturan Daftar Isi</button>
+        <h3>Pilihan yang tersedia</h3>
+        <table>
+          <tr><th>Opsi</th><th>Keterangan</th></tr>
+          <tr><td>Halaman urutan ke-</td><td>Posisi sisip. Halaman buku yang berada di posisi itu dan sesudahnya otomatis bergeser mundur. Jika angka melebihi jumlah halaman, Daftar Isi diletakkan di akhir.</td></tr>
+          <tr><td>Judul halaman</td><td>Teks judul di atas daftar, misalnya "Daftar Isi" atau "Isi Buku".</td></tr>
+          <tr><td>Tingkat</td><td><b>Bab saja</b> memuat judul <code>#</code>. <b>Bab + Sub-bab</b> juga memuat <code>##</code> dengan lekukan.</td></tr>
+          <tr><td>Titik penuntun</td><td>Garis titik-titik antara judul dan nomor halaman.</td></tr>
+        </table>
+        <h3>Yang terjadi di balik layar</h3>
+        <ul>
+          <li>Nomor halaman dihitung dari hasil penataan sebenarnya, bukan perkiraan. Jika Daftar Isi memakai lebih dari satu halaman, nomor di dalamnya sudah dikoreksi otomatis.</li>
+          <li>Halaman Daftar Isi ikut diberi nomor, ikut dalam header berjalan, dan ikut ter-ekspor ke PDF.</li>
+          <li>Pengaturan tersimpan di dalam file <code>.raa</code> (bagian <code>toc</code> pada <code>buku.yaml</code>).</li>
+        </ul>
+        <div class="warnbox"><b>Perhatian.</b> Daftar Isi hanya muncul di <b>Tata Letak</b> dan <b>PDF</b>, bukan di editor teks. Jika sebuah <code>#</code> kosong atau tidak punya teks, baris itu dilewati.</div>
+        <div class="tip"><b>Tips.</b> Untuk buku fiksi, pakai "Bab saja". Untuk buku nonfiksi atau panduan, pilih "Bab + Sub-bab". Kalau ingin Daftar Isi setelah halaman judul dan hak cipta, isi posisi dengan <code>3</code>.</div>
+      </article>
+
+      <article class="help-panel" id="h-media" hidden>
+        <h2>Gambar &amp; Catatan Kaki</h2>
+        <p class="lead">Sisipkan gambar dari tombol pita atau seret file gambar ke editor. Gambar dikompres otomatis dan disimpan dalam file <code>.raa</code>.</p>
+        <h3>Sintaks gambar</h3>
+        <pre>![deskripsi](aset/img-1.jpg){w=60%, align=center}</pre>
+        <table>
+          <tr><th>Atribut</th><th>Nilai</th></tr>
+          <tr><td><code>w=</code></td><td>Lebar: persen (<code>60%</code>), milimeter (<code>50mm</code>), atau piksel.</td></tr>
+          <tr><td><code>align=</code></td><td><code>left</code>, <code>center</code>, <code>right</code>, <code>wrap-left</code>, <code>wrap-right</code> (teks mengalir di sisi gambar).</td></tr>
+        </table>
+        <h3>Edit langsung di Tata Letak</h3>
+        <ul>
+          <li><b>Klik</b> gambar untuk memilih, lalu tarik gagang sudut atau sisi untuk mengubah ukuran.</li>
+          <li><b>Seret</b> gambar ke posisi lain untuk memindahkannya di antara paragraf.</li>
+          <li>Bilah kecil di atas gambar mengatur perataan, mode alir teks, dan hapus.</li>
+          <li>Setiap perubahan langsung ditulis kembali ke naskah di tab Tulis.</li>
+        </ul>
+        <h3>Catatan kaki</h3>
+        <pre>Kalimat biasa[^Penjelasan yang tampil di dasar halaman.] lanjut lagi.</pre>
+        <p>Nomor dibuat otomatis dan berurutan, dan catatan muncul di halaman tempat rujukannya berada. Pilih teks lalu klik tombol catatan kaki untuk membungkusnya.</p>
+      </article>
+
+      <article class="help-panel" id="h-layout" hidden>
+        <h2>Tata Letak &amp; PDF</h2>
+        <p class="lead">Tab Tata Letak menampilkan halaman persis seperti hasil cetak.</p>
+        <h3>Ukuran kertas</h3>
+        <table>
+          <tr><th>Pilihan</th><th>Dimensi</th></tr>
+          <tr><td>A5</td><td>148 × 210 mm</td></tr><tr><td>B5</td><td>176 × 250 mm</td></tr>
+          <tr><td>Novel 13×19</td><td>130 × 190 mm</td></tr><tr><td>Novel 14×21</td><td>140 × 210 mm</td></tr>
+          <tr><td>A4</td><td>210 × 297 mm</td></tr>
+        </table>
+        <h3>Margin &amp; header</h3>
+        <ul>
+          <li><b>Margin dalam (gutter)</b> adalah sisi yang dijilid. Halaman ganjil dan genap otomatis ditukar seperti buku sungguhan.</li>
+          <li><b>Header berjalan</b> menampilkan judul buku di halaman ganjil dan nama penulis di halaman genap (tidak di halaman 1).</li>
+          <li>Setiap <code>#</code> memulai halaman baru. Judul tidak akan tertinggal sendirian di dasar halaman.</li>
+        </ul>
+        <h3>Nomor halaman, header &amp; footer</h3>
+        <p>Buka <b>Header &amp; Nomor</b> di tab Tata Letak. Atur dari halaman fisik ke berapa nomor dimulai dan angka pertamanya (mis. mulai di halaman 3 dengan nomor 23, maka halaman 1&ndash;2 tanpa nomor, header, dan footer bila opsinya dicentang). Teks header dan footer punya kolom terpisah untuk halaman ganjil dan genap, posisinya kiri/tengah/kanan atau tepi luar/dalam, dengan garis atau ornamen opsional. Token: <code>{n}</code> <code>{total}</code> <code>{judul}</code> <code>{penulis}</code> <code>{bab}</code>.</p>
+        <h3>Export PDF yang benar</h3>
+        <ol class="steps">
+          <li>Klik <b>Export PDF</b> atau tekan <span class="kbd">Ctrl</span>+<span class="kbd">P</span>.</li>
+          <li>Pada dialog cetak, tujuan: <b>Simpan sebagai PDF</b>.</li>
+          <li>Margin: <b>Tidak ada (None)</b>, skala: <b>100%</b>, aktifkan <b>Grafik latar belakang</b>, matikan header dan footer browser.</li>
+          <li>Ukuran kertas dipasang otomatis sesuai pengaturan bukumu.</li>
+        </ol>
+        <div class="tip">Untuk hasil terbaik gunakan Chrome atau Edge di desktop. Ukuran font yang disarankan untuk buku cetak adalah 10 sampai 11 pt dengan spasi baris 1,5.</div>
+      </article>
+
+      <article class="help-panel" id="h-file" hidden>
+        <h2>File &amp; Impor</h2>
+        <h3>Format .raa</h3>
+        <p>File <code>.raa</code> adalah arsip ZIP berisi <code>buku.yaml</code> (pengaturan), <code>isi/buku.md</code> (naskah), dan folder <code>aset/</code> (gambar). Aman dibuka dengan program ZIP bila suatu hari kamu perlu mengambil naskahnya.</p>
+        <h3>Buka &amp; impor</h3>
+        <table>
+          <tr><th>Jenis</th><th>Catatan</th></tr>
+          <tr><td><code>.raa</code></td><td>Dokumen AksaRaa lengkap beserta pengaturan dan gambar.</td></tr>
+          <tr><td><code>.md</code> / <code>.txt</code></td><td>Diimpor sebagai naskah. Pengaturan buku memakai nilai saat ini.</td></tr>
+          <tr><td><code>.docx</code></td><td>Dikonversi ke teks bersintaks AksaRaa (judul, tebal, miring). Periksa hasilnya setelah impor.</td></tr>
+        </table>
+        <p>Kamu juga bisa menyeret file langsung ke editor.</p>
+        <h3>Draf otomatis</h3>
+        <p>Naskah, pengaturan, dan gambar disimpan ke penyimpanan browser setiap beberapa detik. Tombol <b>Mulai baru</b> pada banner pemulihan akan membuang draf itu.</p>
+        <div class="warnbox">Draf tersimpan di browser ini saja. Jangan jadikan itu satu-satunya cadangan. Simpan file <code>.raa</code> secara berkala.</div>
+      </article>
+
+      <article class="help-panel" id="h-faq" hidden>
+        <h2>Pintasan &amp; FAQ</h2>
+        <h3>Pintasan keyboard</h3>
+        <table>
+          <tr><th>Tombol</th><th>Aksi</th></tr>
+          <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">S</span></td><td>Simpan ke GitHub</td></tr>
+          <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">Shift</span> + <span class="kbd">S</span></td><td>Unduh .raa ke perangkat</td></tr>
+          <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">O</span></td><td>Buka file</td></tr>
+          <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">N</span></td><td>Dokumen baru</td></tr>
+          <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">P</span></td><td>Export PDF</td></tr>
+          <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">F</span></td><td>Cari &amp; Ganti</td></tr>
+          <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">K</span></td><td>Perintah cepat</td></tr>
+          <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">Shift</span> + <span class="kbd">F</span></td><td>Mode Fokus</td></tr>
+          <tr><td><span class="kbd">Esc</span></td><td>Tutup menu / dialog / keluar Mode Fokus</td></tr>
+          <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">B</span> / <span class="kbd">I</span></td><td>Tebal / miring</td></tr>
+          <tr><td><span class="kbd">F1</span></td><td>Buka Bantuan ini</td></tr>
+        </table>
+        <h3>Pertanyaan umum</h3>
+        <p><b>Baris <code>=f&gt;</code> tidak menjorok?</b><br>Pastikan ada spasi setelah <code>=f&gt;</code> dan simbol berada di awal baris, bukan di tengah kalimat. Jangan ada spasi di antara <code>=</code>, <code>f</code>, dan <code>&gt;</code>.</p>
+        <p><b>Daftar Isi tidak muncul?</b><br>Pastikan kotak dicentang di Setelan, naskah punya minimal satu judul <code>#</code>, dan kamu melihatnya di tab Tata Letak atau PDF.</p>
+        <p><b>Nomor halaman di Daftar Isi tidak cocok?</b><br>Buka kembali tab Tata Letak agar penataan ulang selesai, lalu export. Nomor selalu dihitung dari penataan terbaru.</p>
+        <p><b>Gambar tidak tampil di PDF?</b><br>Aktifkan opsi Grafik latar belakang pada dialog cetak dan tunggu halaman selesai dimuat.</p>
+        <p><b>Font terlihat berbeda di komputer lain?</b><br>Font Source Serif 4 dan Inter dimuat dari internet. Tanpa koneksi, browser memakai font cadangan.</p>
+        <p><b>Tema gelap?</b><br>Klik ikon matahari/bulan di header. Halaman buku tetap putih supaya sesuai hasil cetak.</p>
+      </article>
+
+      <article class="help-panel" id="h-terbit" hidden>
+        <h2>Ekspor &amp; Terbit</h2>
+        <p class="lead">Dari menu samping (atau <span class="kbd">Ctrl</span>+<span class="kbd">K</span>) kamu bisa export ke format penerbitan.</p>
+        <table>
+          <tr><th>Format</th><th>Untuk apa</th></tr>
+          <tr><td><code>PDF</code></td><td>Cetak &amp; POD (print-on-demand). Pakai dialog cetak: Simpan sebagai PDF, margin None, 100%.</td></tr>
+          <tr><td><code>EPUB</code></td><td>Ebook untuk Google Play Books, Kobo, Apple Books, dll. Bab otomatis dari <code>#</code>, gambar ikut, metadata dari Setelan.</td></tr>
+          <tr><td><code>.md</code></td><td>Naskah mentah bersintaks AksaRaa. Cocok untuk arsip &amp; kolaborasi.</td></tr>
+          <tr><td><code>.txt</code></td><td>Teks polos tanpa simbol. Cocok untuk editor naskah &amp; proofreading.</td></tr>
+          <tr><td><code>.html</code></td><td>Halaman web mandiri dengan gaya buku. Cocok untuk pratinjau online.</td></tr>
+        </table>
+        <h3>Halaman judul &amp; hak cipta</h3>
+        <p>Isi <b>Penerbit, Edisi, ISBN, Tahun</b> di Setelan, lalu klik <b>Sisipkan halaman judul</b>. AksaRaa menambahkan halaman judul + halaman hak cipta di awal naskah. Komentar <code>&lt;!-- ... --&gt;</code> di naskah diabaikan saat dicetak — berguna untuk catatan internal.</p>
+        <h3>Siap Terbit?</h3>
+        <p>Tombol <b>Siap Terbit?</b> memeriksa judul, penulis, bab kosong, alt gambar, Daftar Isi, ISBN, dan target kata. Jalankan sebelum export besar.</p>
+        <button class="help-cta" data-act="preflight"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Jalankan Pemeriksaan</button>
+      </article>
+
+      <article class="help-panel" id="h-github" hidden>
+        <h2>GitHub &amp; Sinkron</h2>
+        <p class="lead"><b>Simpan</b> mengirim naskah ke GitHub (sumber kebenaran). <b>Unduh</b> menyimpan file ke perangkatmu. Keduanya terpisah dan tidak otomatis per ketikan.</p>
+        <table>
+          <tr><th>Tombol</th><th>Fungsi</th></tr>
+          <tr><td><b>Katalog</b> <span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">O</span></td><td>Menampilkan semua proyek (di perangkat &amp; GitHub) seperti file manager: cari, filter, urutkan, buka, unduh, duplikat, kirim ke GitHub, hapus.</td></tr>
+          <tr><td><b>Simpan</b> <span class="kbd">Ctrl</span>+<span class="kbd">S</span></td><td>Mengemas .raa lalu commit ke repo (buat baru, atau ganti file lama dalam satu commit).</td></tr>
+          <tr><td><b>Unduh</b> <span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">S</span></td><td>Menyimpan .raa, .md, .txt, .html, .epub, atau PDF ke perangkat.</td></tr>
+          <tr><td><b>Sinkron</b></td><td>Mengirim antrean yang menunggu dan memperbarui daftar berkas dari GitHub.</td></tr>
+        </table>
+        <h3>Menghubungkan repo</h3>
+        <ol class="steps"><li>Klik <b>Sinkron</b> (atau menu → Koneksi GitHub).</li><li>Tempel link repo, misalnya <code>https://github.com/nama/naskah</code>. Repo privat boleh.</li><li>Tempel token fine-grained dengan izin <b>Contents: Read and write</b> lalu <b>Uji koneksi</b>.</li></ol>
+        <h3>Offline</h3>
+        <p>Menulis, mengedit, dan menyimpan tetap jalan tanpa internet. Setiap Simpan/Hapus masuk antrean dan dikirim berurutan saat online. Indikator di header: <i>Belum disimpan</i>, <i>Sinkron · n</i> (antrean), <i>Offline</i>, <i>Tersinkron</i>.</p>
+        <div class="warnbox"><b>Token = kunci akses.</b> Disimpan hanya di perangkatmu. Pakai token yang dibatasi ke satu repo dan jangan bagikan layar yang menampilkannya.</div>
+      </article>
+
+      <article class="help-panel" id="h-alat" hidden>
+        <h2>Alat Penulis</h2>
+        <p class="lead">Fitur untuk menulis panjang dengan tenang dan aman.</p>
+        <h3>Progres &amp; target</h3>
+        <p>Kartu <b>Progres naskah</b> di menu samping menunjukkan kata, bab, estimasi halaman, dan persen menuju target. Atur target di Setelan (mis. 50.000 untuk novel). Setiap bab di daftar struktur menampilkan jumlah katanya, dan bab tempat kursor berada ditandai.</p>
+        <h3>Manajemen bab</h3>
+        <p>Tombol <b>+ Bab</b> menambah bab di akhir. Setiap judul bab punya aksi <b>ganti nama, hapus, pindah naik/turun</b>. Hapus bab menghapus judul beserta isinya sampai bab berikutnya — konfirmasi dulu.</p>
+        <h3>Mode Fokus</h3>
+        <p><b>Mode Fokus</b> menyembunyikan header, toolbar, dan footer agar hanya naskah yang terlihat. Keluar dengan <span class="kbd">Esc</span> atau tombol melayang di bawah.</p>
+        <h3>Riwayat versi</h3>
+        <p><b>Riwayat versi</b> menyimpan snapshot naskah di browser. Buat snapshot sebelum revisi besar, pulihkan kapan saja. Draf otomatis tetap berjalan seperti biasa.</p>
+        <h3>Perintah cepat</h3>
+        <p>Tekan <span class="kbd">Ctrl</span>+<span class="kbd">K</span> untuk mencari semua perintah: export, mode, bab, tema, dan lainnya.</p>
+        <button class="help-cta" data-act="focus"><svg class="ic" aria-hidden="true"><use href="#i-focus"/></svg>Coba Mode Fokus</button>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+</div>
+
+<div id="drawer-backdrop" aria-hidden="true"></div>
+
+<div id="modal-backdrop" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <h3 id="modal-title">Pengaturan Buku & Tata Letak</h3>
+    <div class="form-grid">
+      <div class="form-field">
+        <label for="meta-judul">Judul Buku</label>
+        <input type="text" id="meta-judul">
+      </div>
+      <div class="form-field">
+        <label for="meta-penulis">Penulis</label>
+        <input type="text" id="meta-penulis">
+      </div>
+    </div>
+    <div class="form-grid">
+      <div class="form-field">
+        <label for="meta-ukuran">Ukuran Kertas</label>
+        <select id="meta-ukuran">
+          <option value="A5">A5 (148×210 mm)</option>
+          <option value="B5">B5 (176×250 mm)</option>
+          <option value="13x19">Novel 13×19 cm</option>
+          <option value="14x21">Novel 14×21 cm</option>
+          <option value="A4">A4 (210×297 mm)</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label for="meta-font-isi">Font Isi</label>
+        <select id="meta-font-isi">
+          <option value="Source Serif 4">Source Serif 4 (Buku Klasik)</option>
+          <option value="Georgia">Georgia (Serif)</option>
+          <option value="Inter">Inter (Sans Modern)</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-grid">
+      <div class="form-field">
+        <label for="meta-font-size">Ukuran Huruf Isi (pt)</label>
+        <input type="number" id="meta-font-size" min="8.5" max="15" step="0.5">
+      </div>
+      <div class="form-field">
+        <label for="meta-line-height">Spasi Baris (Line Height)</label>
+        <input type="number" id="meta-line-height" min="1.2" max="2.2" step="0.05">
+      </div>
+    </div>
+    <div class="form-grid">
+      <div class="form-field">
+        <label for="meta-m-atas">Margin Atas (mm)</label>
+        <input type="number" id="meta-m-atas" min="5" max="50" step="1">
+      </div>
+      <div class="form-field">
+        <label for="meta-m-bawah">Margin Bawah (mm)</label>
+        <input type="number" id="meta-m-bawah" min="5" max="50" step="1">
+      </div>
+    </div>
+    <div class="form-grid">
+      <div class="form-field">
+        <label for="meta-m-dalam">Margin Dalam / Gutter (mm)</label>
+        <input type="number" id="meta-m-dalam" min="5" max="50" step="1">
+      </div>
+      <div class="form-field">
+        <label for="meta-m-luar">Margin Luar (mm)</label>
+        <input type="number" id="meta-m-luar" min="5" max="50" step="1">
+      </div>
+    </div>
+    <label class="form-check">
+      <input type="checkbox" id="meta-running-header">
+      <span>Tampilkan judul buku & bab di header halaman (cetak/layout)</span>
+    </label>
+    <div class="form-grid">
+      <div class="form-field">
+        <label for="meta-target">Target Kata (mis. 50000 untuk novel)</label>
+        <input type="number" id="meta-target" min="0" max="2000000" step="1000">
+      </div>
+      <div class="form-field">
+        <label for="meta-tahun">Tahun Hak Cipta</label>
+        <input type="number" id="meta-tahun" min="1900" max="2100" step="1">
+      </div>
+    </div>
+    <div class="form-grid">
+      <div class="form-field">
+        <label for="meta-penerbit">Penerbit</label>
+        <input type="text" id="meta-penerbit" placeholder="mis. Penerbit Indie">
+      </div>
+      <div class="form-field">
+        <label for="meta-edisi">Edisi</label>
+        <input type="text" id="meta-edisi" placeholder="mis. Edisi pertama">
+      </div>
+    </div>
+    <div class="form-field">
+      <label for="meta-isbn">ISBN (opsional, untuk terbit)</label>
+      <input type="text" id="meta-isbn" placeholder="mis. 978-602-000-000-0">
+    </div>
+    <div id="toc-section" class="toc-box">
+      <label class="form-check strong"><input type="checkbox" id="meta-toc-on"><span><svg class="ic" aria-hidden="true"><use href="#i-toc"/></svg> Buat halaman Daftar Isi otomatis <em>(opsional)</em></span></label>
+      <div id="toc-fields" class="form-grid off">
+        <div class="form-field"><label for="meta-toc-pos">Jadi halaman urutan ke-</label><input type="number" id="meta-toc-pos" min="1" max="999" step="1"></div>
+        <div class="form-field"><label for="meta-toc-title">Judul halaman</label><input type="text" id="meta-toc-title"></div>
+        <div class="form-field"><label for="meta-toc-depth">Tingkat yang dimuat</label><select id="meta-toc-depth"><option value="1">Bab saja (#)</option><option value="2">Bab + Sub-bab (# dan ##)</option></select></div>
+        <label class="form-check"><input type="checkbox" id="meta-toc-dots"><span>Titik-titik penuntun</span></label>
+      </div>
+    </div>
+    <div class="modal-actions">
+      <button type="button" id="modal-titlepage">Sisipkan halaman judul</button>
+      <button type="button" id="modal-cancel">Batal</button>
+      <button type="button" class="primary" id="modal-save">Terapkan</button>
+    </div>
+  </div>
+</div>
+
+<div id="gh-backdrop" hidden>
+  <div class="modal-card wide" role="dialog" aria-modal="true" aria-labelledby="gh-title">
+    <h3 id="gh-title">Koneksi GitHub</h3>
+    <p class="modal-sub">Tombol <b>Simpan</b> mengirim naskah ke repositori ini sebagai commit. Repo <b>privat</b> didukung. Token hanya disimpan di perangkat ini (IndexedDB).</p>
+    <div class="form-field"><label for="gh-url">Link repositori</label><input type="text" id="gh-url" placeholder="https://github.com/pengguna/naskah-saya" autocomplete="off" spellcheck="false"></div>
+    <div id="gh-parsed"></div>
+    <div class="form-field"><label for="gh-token">Token akses (fine-grained PAT)</label><input type="password" id="gh-token" placeholder="github_pat_…" autocomplete="off" spellcheck="false">
+      <div class="gh-help">Cukup tempel link repo dan token. Cabang bawaan terdeteksi otomatis saat <b>Uji koneksi</b>.</div></div>
+    <details class="gh-steps"><summary>Cara membuat token (1 menit)</summary><ol>
+      <li>Buka <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a>.</li>
+      <li><b>Repository access</b> → <i>Only select repositories</i> → pilih repo naskahmu (privat pun bisa).</li>
+      <li><b>Permissions → Repository → Contents</b> → <i>Read and write</i>. Lainnya biarkan kosong.</li>
+      <li><b>Generate token</b>, salin, tempel di atas. Repo harus sudah punya minimal satu commit (centang <i>Add a README</i> saat membuat).</li></ol></details>
+    <div class="form-grid">
+      <div class="form-field"><label for="gh-branch">Cabang (branch)</label><input type="text" id="gh-branch" placeholder="otomatis"></div>
+      <div class="form-field"><label for="gh-base">Folder penyimpanan</label><input type="text" id="gh-base" placeholder="naskah"></div>
+    </div>
+    <div class="form-field"><label for="gh-tpl">Pesan commit <span style="opacity:.7">({judul} {tanggal} {kata} {op})</span></label><input type="text" id="gh-tpl"></div>
+    <label class="form-check"><input type="checkbox" id="gh-auto"><span>Kirim antrean otomatis saat kembali online</span></label>
+    <div id="gh-result"></div>
+    <div class="modal-actions">
+      <button type="button" id="gh-disc">Putuskan</button><button type="button" id="gh-dl">Unduh .raa saja</button>
+      <button type="button" id="gh-test">Uji koneksi</button><button type="button" id="gh-cancel">Tutup</button><button type="button" class="primary" id="gh-save">Simpan koneksi</button>
+    </div>
+  </div>
+</div>
+
+<div id="cat-backdrop" hidden>
+  <div class="cat-card" role="dialog" aria-modal="true" aria-labelledby="cat-title">
+    <div class="cat-head"><h3 id="cat-title">Katalog Proyek</h3><button id="cat-close" aria-label="Tutup">✕</button></div>
+    <div class="cat-tools">
+      <input type="search" id="cat-q" placeholder="Cari judul, penulis, atau nama berkas…" autocomplete="off">
+      <div class="cat-chips" id="cat-chips"><button data-f="all" class="on">Semua</button><button data-f="local">Di perangkat</button><button data-f="github">GitHub</button><button data-f="queue">Antrean</button></div>
+      <select id="cat-sort" aria-label="Urutkan"><option value="recent">Terbaru</option><option value="title">Judul A–Z</option><option value="words">Kata terbanyak</option></select>
+      <button id="cat-view" type="button">☰ Daftar</button>
+    </div>
+    <div class="cat-actions"><button id="cat-new" class="primary" type="button">+ Proyek baru</button><button id="cat-import" type="button">Impor file…</button><button id="cat-refresh" type="button">Muat ulang GitHub</button><span id="cat-info"></span></div>
+    <div id="cat-list" class="cat-list grid"></div>
+  </div>
+</div>
+
+<div id="dl-menu" hidden role="menu">
+  <div class="dm-t">Unduh ke perangkat</div>
+  <button data-dl="raa"><svg class="ic" aria-hidden="true"><use href="#i-save"/></svg>Naskah .raa</button>
+  <button data-dl="pdf"><svg class="ic" aria-hidden="true"><use href="#i-pdf"/></svg>PDF cetak</button>
+  <button data-dl="epub"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg>EPUB ebook</button>
+  <button data-dl="md"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg>Markdown (.md)</button>
+  <button data-dl="txt"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg>Teks polos (.txt)</button>
+  <button data-dl="html"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>HTML web</button>
+</div>
+
+<div id="print-mount" aria-hidden="true"></div>
+
+<footer>
+  <span id="stats">—</span>
+  <span id="linecol" title="Posisi kursor">Baris 1, Kol 1</span>
+  <span id="draft-time" title="Draf terakhir tersimpan"></span>
+  <span class="right" id="status">siap</span>
+</footer>
+
+<button id="focus-exit" hidden><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg>Keluar Mode Fokus <span class="kbd">Esc</span></button>
+
+<div id="history-backdrop" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="history-title">
+    <h3 id="history-title">Riwayat Versi</h3>
+    <p class="modal-sub">Snapshot naskah tersimpan di browser ini. Pulihkan untuk kembali ke versi lama. Gambar ikut tersimpan bila ruang cukup.</p>
+    <div class="modal-actions" style="justify-content:flex-start;margin:0 0 10px">
+      <button type="button" id="history-snap" class="primary">Buat snapshot sekarang</button>
+      <button type="button" id="history-close">Tutup</button>
+    </div>
+    <div id="history-list"></div>
+  </div>
+</div>
+
+<div id="preflight-backdrop" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="preflight-title">
+    <h3 id="preflight-title">Pemeriksaan Siap Terbit</h3>
+    <p class="modal-sub">Cek cepat sebelum export PDF/EPUB. Perbaiki yang gagal, pertimbangkan yang berperingatan.</p>
+    <div id="preflight-summary"></div>
+    <div id="preflight-list"></div>
+    <div class="modal-actions">
+      <button type="button" id="preflight-rerun">Jalankan ulang</button>
+      <button type="button" class="primary" id="preflight-close">Tutup</button>
+    </div>
+  </div>
+</div>
+
+<div id="palette-backdrop" hidden>
+  <div class="palette-card" role="dialog" aria-modal="true" aria-label="Perintah cepat">
+    <input type="text" id="palette-q" placeholder="Ketik perintah… (mis. epub, fokus, bab)" autocomplete="off">
+    <div id="palette-list"></div>
+    <div class="palette-hint"><span class="kbd">↑↓</span> pilih · <span class="kbd">Enter</span> jalankan · <span class="kbd">Esc</span> tutup</div>
+  </div>
+</div>
+
+<input type="file" id="file-input"
+  accept=".raa,.zip,.md,.markdown,.txt,.docx,application/zip,application/x-aksaraa,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/markdown,text/plain" hidden>
+<input type="file" id="img-input" accept="image/*" hidden>
+
+<!--@js-->
+</body>
+</html>

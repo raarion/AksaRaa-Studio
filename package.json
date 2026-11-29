@@ -1,0 +1,12 @@
+{
+  "name": "aksaraa-studio",
+  "version": "5.0.0",
+  "description": "AksaRaa Studio — penata naskah buku single-page (HTML), dengan simpan ke GitHub, mode offline, dan katalog proyek.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node tools/serve.mjs",
+    "dev": "node build.mjs && node tools/serve.mjs"
+  }
+}
