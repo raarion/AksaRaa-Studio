@@ -84,23 +84,52 @@ async function saveToGithub() {
   } catch (e) { setStatus('gagal menyimpan: ' + e.message, true); console.error(e); }
 }
 
-/* ── Membuka berkas GitHub (dipakai Katalog Proyek) ── */
+/* ── Membuka berkas GitHub (dipakai Katalog Proyek) ──
+   PENTING: jangan sentuh elemen UI di sini. Versi lama memanggil $('files-backdrop').hidden = true,
+   tetapi elemen #files-backdrop sudah tidak ada sejak v5 (kini #cat-backdrop), sehingga baris itu
+   melempar TypeError pada SETIAP pembukaan dan tombol Buka gagal diam-diam. Penutupan katalog
+   ditangani catOpen() hanya setelah pembukaan benar-benar berhasil. */
 async function openRemote(path) {
-  let bytes = null;
-  const pend = (await IDB.all('sync_queue')).find(q => q.path === path && q.op !== 'delete');
-  if (pend) bytes = pend.bytes; // versi lokal yang belum terkirim lebih baru
-  if (!bytes && navigator.onLine && ghReady()) {
-    try {
-      setStatus('mengunduh dari GitHub…');
-      bytes = await ghDownload(path);
-      const m = await IDB.get('remote_meta', path);
-      await IDB.put('docs', { k: path, raa: bytes, sha: m && m.sha, ts: Date.now() });
-    } catch (e) { setStatus('gagal mengunduh: ' + e.message, true); }
+  try {
+    if (!path) throw new Error('lokasi berkas GitHub tidak valid');
+    const nm = path.split('/').pop();
+    let bytes = null, src = '';
+    // 1. Versi lokal yang belum terkirim lebih baru daripada GitHub
+    const pend = (await IDB.all('sync_queue')).find(q => q.path === path && q.op !== 'delete');
+    if (pend) { bytes = pend.bytes; src = 'antrean lokal (belum terkirim)'; }
+    // 2. Unduh versi terbaru dari GitHub; gagal unduh tidak lagi diam-diam memakai cache lama
+    if (!bytes && navigator.onLine && ghReady()) {
+      try {
+        setStatus('mengunduh dari GitHub…');
+        const b = await ghDownload(path);
+        if (!b || !b.length) throw new Error('GitHub mengembalikan berkas kosong');
+        await readZip(b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength)); // tolak berkas rusak sebelum masuk cache
+        bytes = b;
+        const m = await IDB.get('remote_meta', path);
+        await IDB.put('docs', { k: path, raa: bytes, sha: m && m.sha, ts: Date.now() });
+        src = 'GitHub';
+      } catch (e) { setStatus('unduhan GitHub gagal: ' + e.message, true); }
+    }
+    // 3. Salinan offline sebagai cadangan terakhir, dengan status yang jelas
+    if (!bytes) {
+      const d = await IDB.get('docs', path);
+      if (d && d.raa) { bytes = d.raa; src = 'salinan offline'; }
+      else throw new Error(!navigator.onLine ? 'offline dan berkas belum tersedia offline'
+        : !ghReady() ? 'GitHub belum terhubung (klik chip GitHub untuk menghubungkan)'
+        : 'unduhan GitHub gagal dan belum ada salinan offline');
+    }
+    // 4. Muat ke editor; false = dibatalkan pengguna / gagal (statusnya sudah ditampilkan openFile)
+    if (!await openFile(new File([bytes], nm, { type: 'application/zip' }))) return false;
+    state.remote = { path };
+    state.dirty = false;
+    refreshStats(); saveDraft(); stashCurrent();
+    setStatus(`dibuka: ${nm} (${src})`);
+    return true;
+  } catch (e) {
+    console.warn('openRemote', e);
+    setStatus('gagal membuka dari GitHub: ' + e.message, true);
+    return false;
   }
-  if (!bytes) { const d = await IDB.get('docs', path); bytes = d && d.raa; if (bytes) setStatus('dibuka dari salinan offline'); }
-  if (!bytes) { setStatus('berkas belum tersedia offline', true); return; }
-  $('files-backdrop').hidden = true;
-  if (await openFile(new File([bytes], path.split('/').pop()))) { state.remote = { path }; state.dirty = false; refreshStats(); saveDraft(); stashCurrent(); }
 }
 /* ── Chip status sinkron ── */
 function renderSync() {
