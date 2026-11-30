@@ -59,12 +59,21 @@ async function rowBytes(row) {
 
 async function catOpen(row) {
   if (row.current) { closeCatalog(); return; }
-  closeCatalog();
-  if (row.local) {
-    const d = await IDB.get('docs', 'p:' + row.id);
-    if (!d) { setStatus('salinan lokal tidak ditemukan', true); return; }
-    if (await openFile(new File([d.raa], row.filename || 'buku.raa'))) { state.remote = row.remote ? { path: row.remote } : null; state.dirty = !!row.dirty; refreshStats(); saveDraft(); }
-  } else await openRemote(row.remote);
+  setStatus('membuka proyek…');
+  let ok = false;
+  try {
+    if (row.local) {
+      const d = await IDB.get('docs', 'p:' + row.id);
+      if (!d || !d.raa) throw new Error('salinan lokal tidak ditemukan');
+      ok = await openFile(new File([d.raa], row.filename || 'buku.raa', { type: 'application/zip' }));
+      if (ok) { state.remote = row.remote ? { path: row.remote } : null; state.dirty = !!row.dirty; refreshStats(); saveDraft(); }
+    } else ok = await openRemote(row.remote);
+  } catch (e) {
+    console.warn('catOpen', e);
+    setStatus('tidak dapat membuka proyek: ' + e.message, true);
+  }
+  // Katalog hanya ditutup setelah pembukaan berhasil; bila gagal/dibatalkan, tetap terbuka agar bisa dicoba lagi
+  if (ok) closeCatalog();
 }
 async function catDownload(row) {
   try { const b = await rowBytes(row); if (!b) throw new Error('berkas belum tersedia offline'); downloadBlob(new Blob([b], { type: 'application/zip' }), row.filename || 'buku.raa'); setStatus('diunduh: ' + (row.filename || 'buku.raa')); }

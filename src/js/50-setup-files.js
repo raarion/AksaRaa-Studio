@@ -87,7 +87,7 @@ async function openFile(file) {
   if (ext === 'docx') return importDocx(file);
   if (ext === 'md' || ext === 'markdown' || ext === 'txt') return importMarkdown(file);
 
-  if (state.dirty && !confirm('Buang perubahan yang belum disimpan?')) return;
+  if (state.dirty && !confirm('Buang perubahan yang belum disimpan?')) { setStatus('pembukaan dibatalkan — perubahan tetap dipertahankan', true); return false; }
   stashCurrent();
   if (state.markdown && state.markdown !== DEFAULT_MD) takeSnapshot('Sebelum buka file lain', true);
   setStatus('membuka .raa…');
@@ -159,11 +159,12 @@ async function openFile(file) {
   } catch (e) {
     setStatus('gagal membuka: ' + e.message, true);
     console.error(e);
+    return false;
   }
 }
 
 async function importMarkdown(file) {
-  if (state.dirty && !confirm('Buang perubahan yang belum disimpan?')) return;
+  if (state.dirty && !confirm('Buang perubahan yang belum disimpan?')) { setStatus('pembukaan dibatalkan — perubahan tetap dipertahankan', true); return false; }
   stashCurrent();
   setStatus('mengimpor teks…');
   try {
@@ -189,7 +190,7 @@ async function importDocx(file) {
     setStatus('library mammoth belum termuat', true);
     return;
   }
-  if (state.dirty && !confirm('Buang perubahan yang belum disimpan?')) return;
+  if (state.dirty && !confirm('Buang perubahan yang belum disimpan?')) { setStatus('pembukaan dibatalkan — perubahan tetap dipertahankan', true); return false; }
   stashCurrent();
   setStatus('mengimpor docx…');
   try {
